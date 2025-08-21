@@ -13,7 +13,7 @@ I’m passionate about building applications, learning new technologies, and app
 
 ### [LibrarySolutions](https://github.com/senoca-job/LibrarySolutions)  
 **Backend:** Java
-**Database:** Postgres SQL  
+**Database:** PostgreSQL  
 **Tools:** JDBC, Java Sockets  
 **Description:** Computerized book inventory system for libraries.  
 
