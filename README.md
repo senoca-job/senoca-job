@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I’m Sergio 👋  
 
-<!--
-**senoca-job/senoca-job** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/senoca)
+[![Email](https://img.shields.io/badge/Email-snc.job@protonmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:snc.job@protonmail.com)
 
-Here are some ideas to get you started:
+Junior Developer | Multiplatform Application Development | IT Enthusiast  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m passionate about building applications, learning new technologies, and applying AI and automation to solve real-world problems.  
+
+---
+
+## 📂 Featured Projects  
+
+### [LibrarySolutions](https://github.com/senoca-job/LibrarySolutions)  
+**Backend:** Java
+**Database:** Postgres SQL  
+**Tools:** JDBC, Java Sockets  
+**Description:** Computerized book inventory system for libraries.  
+
+### [MediaCaptureApp](https://github.com/senoca-job/MediaCaptureApp)  
+**Frontend:** Kotlin + Jetpack Compose
+**Tools:** ExoPlayer  
+**Description:** Android camera app.
+
+---
+
+## 💻 Skills  
+
+- **Programming Languages:** Java, C/C++, C#, Python, SQL, JQL  
+- **Web:** HTML, CSS, JavaScript, WordPress, Hugo  
+- **Databases:** PostgreSQL, Oracle, MySQL, Access, Sedna, eXist  
+- **Tools:** Git, Android Studio, ERP/Odoo, VMWare, LaTeX  
+- **Operating Systems:** Windows, GNU/Linux  
+- **Languages:** Spanish, Catalan, Galician (native), English C1  
+
+---
+
+## 📫 Contact  
+
+- Email: snc.job@protonmail.com  
+- LinkedIn: [www.linkedin.com/in/senoca](https://www.linkedin.com/in/senoca)  
+
+---
+
+> “Continuous learning is the key to staying relevant in tech.”
